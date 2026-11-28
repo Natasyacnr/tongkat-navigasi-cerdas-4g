@@ -5,6 +5,6 @@ Instalasi: Arduino IDE, library TinyGPSPlus, konfigurasi ESP32, dan cara upload.
 Keterangan penelitian: Kode merupakan implementasi prototipe skripsi.
 
 Peneliti: Allenisa C N Rompis 
-Program Studi: Informatika
+Fakultas/Jurusan: Fakultas Ilmu Komputer/Informatika
 Universitas: Universitas Klabat
 Tahun: 2026
